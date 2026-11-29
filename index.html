@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>language group research list</title>
+  <meta name="description" content="The HKUST / HKUST(GZ) group research landscape, with 30 project entries across six research areas.">
+  <style>
+:root {
+  color-scheme: light;
+  --ink: #142842;
+  --muted: #465d75;
+  --blue: #234f8e;
+  --line: #d6e1ee;
+  --paper: #fff;
+  --background: #f3f7fc;
+  font: 1rem/1.55 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; color: var(--ink); background: var(--background); }
+h1, h2, h3, p, ul, dl, dd { margin: 0; }
+a { color: var(--blue); }
+a:focus-visible { outline: 3px solid #b74c1c; outline-offset: 4px; }
+.container { width: min(calc(100% - 2rem), 70rem); margin-inline: auto; }
+header { background: #112e56; color: #fff; }
+header .container { padding-block: clamp(2rem, 7vw, 4.5rem) 2rem; }
+.subtitle { color: #c2d9f7; }
+h1 {
+  font-size: clamp(2.15rem, 6.5vw, 4.3rem);
+  line-height: 1.08;
+  letter-spacing: -.045em;
+  margin: .6rem 0 1.35rem;
+}
+.members { display: flex; flex-wrap: wrap; gap: .45rem 1rem; color: #e1edfc; list-style: none; padding: 0; }
+nav { padding: 1.2rem 0; border-bottom: 1px solid var(--line); }
+nav ul { display: flex; flex-wrap: wrap; gap: .5rem 1.15rem; list-style: none; padding: 0; }
+nav a { text-underline-offset: .24em; font-size: .95rem; }
+main { padding-block: .3rem 3rem; }
+.research-area { margin-top: 2rem; scroll-margin-top: 1rem; }
+h2 { font-size: clamp(1.35rem, 3vw, 1.95rem); line-height: 1.2; margin-bottom: .85rem; }
+.projects {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: .75rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
+}
+.project {
+  display: flex;
+  flex-direction: column;
+  padding: 1rem 1.1rem;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: .7rem;
+}
+h3 { font-size: 1.075rem; line-height: 1.3; }
+.member { color: var(--muted); font-size: .93rem; margin-top: .32rem; }
+.focus { margin-top: .65rem; }
+.status-line { display: flex; align-items: baseline; flex-wrap: wrap; gap: .3rem .6rem; margin-top: auto; padding-top: .7rem; }
+.status { display: inline-block; font-weight: 650; background: #ecf1f8; padding: .17rem .5rem; border-radius: .28rem; font-size: .88rem; }
+.published { color: #174d79; background: #e8f2fe; }
+.ongoing { color: #674506; background: #fff0d2; }
+.completed { color: #245243; background: #e2f3eb; }
+.pending { color: #49586a; background: #edf0f5; }
+.venue { color: var(--muted); font-size: .92rem; }
+.relations { background: var(--paper); border: 1px solid var(--line); border-radius: .7rem; padding-inline: 1.1rem; }
+.relations div { display: grid; grid-template-columns: minmax(10rem, 1fr) 1.7fr; gap: .3rem 1.2rem; padding: .8rem 0; }
+.relations div + div { border-top: 1px solid var(--line); }
+.relations dt { font-weight: 650; }
+.relations dd { color: var(--muted); }
+footer { color: var(--muted); border-top: 1px solid var(--line); padding-block: 1.25rem 2rem; }
+@media (max-width: 38rem) {
+  .relations div { grid-template-columns: 1fr; }
+}
+  </style>
+</head>
+<body>
+<header>
+  <div class="container">
+    <p class="subtitle">Group Research Landscape · HKUST / HKUST(GZ) · 28 Nov 2026</p>
+    <h1>language group research list</h1>
+    <ul class="members" aria-label="Group members">
+      <li>Wenxin Zhao</li>
+      <li>Zuohan Wu</li>
+      <li>Qingfa Xiao</li>
+      <li>Luyu Qiu</li>
+      <li>Le Cheng</li>
+      <li>Bingcen Liu</li>
+      <li>Fuda Ye</li>
+    </ul>
+  </div>
+</header>
+<div class="container">
+<nav aria-label="Research areas">
+  <ul>
+    <li><a href="#systems-infrastructure">Systems Infrastructure</a></li>
+    <li><a href="#agentic-data-use">Agentic Data Use</a></li>
+    <li><a href="#data-representation">Data Representation</a></li>
+    <li><a href="#retrieval-evidence-selection">Retrieval &amp; Evidence Selection</a></li>
+    <li><a href="#data-evaluation">Data &amp; Evaluation</a></li>
+    <li><a href="#interpretability-model-foundations">Interpretability &amp; Model Foundations</a></li>
+    <li><a href="#research-relationships">Research relationships</a></li>
+  </ul>
+</nav>
+<main>
+<section class="research-area" id="systems-infrastructure" aria-labelledby="systems-infrastructure-heading">
+    <h2 id="systems-infrastructure-heading">Systems Infrastructure</h2>
+    <ul class="projects">
+      <li class="project">
+        <h3>Multi-Agent KV Cache Reuse</h3>
+        <p class="member">Wenxin Zhao</p>
+        <p class="status-line"><span class="status ongoing">Ongoing</span></p>
+      </li>
+      <li class="project">
+        <h3>ActQKV</h3>
+        <p class="member">Qingfa Xiao</p>
+        <p class="focus">Activation-aware KV retrieval</p>
+        <p class="status-line"><span class="status published">Published / Public</span> <span class="venue">arXiv 2025</span></p>
+      </li>
+      <li class="project">
+        <h3>MaidLog</h3>
+        <p class="member">Zuohan Wu</p>
+        <p class="focus">Lightweight log anomaly detection</p>
+        <p class="status-line"><span class="status published">Published / Public</span> <span class="venue">ICDE 2026</span></p>
+      </li>
+    </ul>
+  </section>
+
+  <section class="research-area" id="agentic-data-use" aria-labelledby="agentic-data-use-heading">
+    <h2 id="agentic-data-use-heading">Agentic Data Use</h2>
+    <ul class="projects">
+      <li class="project">
+        <h3>VoG</h3>
+        <p class="member">Wenxin Zhao</p>
+        <p class="focus">Stepwise KG verification</p>
+        <p class="status-line"><span class="status published">Published / Public</span> <span class="venue">ICLR 2026</span></p>
+      </li>
+      <li class="project">
+        <h3>Agent Decision-Making</h3>
+        <p class="member">Zuohan Wu</p>
+        <p class="focus">Path choice &amp; stopping</p>
+        <p class="status-line"><span class="status ongoing">Ongoing</span></p>
+      </li>
+      <li class="project">
+        <h3>Agentic Text-to-SQL</h3>
+        <p class="member">Qingfa Xiao</p>
+        <p class="focus">Intermediate representations</p>
+        <p class="status-line"><span class="status ongoing">Ongoing</span></p>
+      </li>
+      <li class="project">
+        <h3>Interactive Text-to-SQL</h3>
+        <p class="member">Luyu Qiu</p>
+        <p class="focus">Two manuscripts</p>
+        <p class="status-line"><span class="status published">Published / Public</span> <span class="venue">arXiv 2025 · DC4AI / ICPP Wksp 2026</span></p>
+      </li>
+      <li class="project">
+        <h3>Multi-Agent Orchestration</h3>
+        <p class="member">Le Cheng</p>
+        <p class="focus">Roles &amp; execution order</p>
+        <p class="status-line"><span class="status pending">To confirm</span></p>
+      </li>
+      <li class="project">
+        <h3>RAG</h3>
+        <p class="member">Le Cheng</p>
+        <p class="focus">Evidence-assisted generation</p>
+        <p class="status-line"><span class="status pending">To confirm</span></p>
+      </li>
+      <li class="project">
+        <h3>Visual Question Answering</h3>
+        <p class="member">Bingcen Liu</p>
+        <p class="status-line"><span class="status ongoing">Ongoing</span></p>
+      </li>
+      <li class="project">
+        <h3>R²AG</h3>
+        <p class="member">Fuda Ye</p>
+        <p class="focus">Retrieval features</p>
+        <p class="status-line"><span class="status published">Published / Public</span> <span class="venue">Findings of EMNLP 2024</span></p>
+      </li>
+      <li class="project">
+        <h3>ConRAG</h3>
+        <p class="member">Fuda Ye</p>
+        <p class="focus">Retriever–LLM connection</p>
+        <p class="status-line"><span class="status published">Published / Public</span> <span class="venue">ACM TKDD 2026</span></p>
+      </li>
+      <li class="project">
+        <h3>BubbleRAG</h3>
+        <p class="member">Fuda Ye</p>
+        <p class="focus">Thought bookmarks</p>
+        <p class="status-line"><span class="status published">Published / Public</span> <span class="venue">Findings of ACL 2026</span></p>
+      </li>
+      <li class="project">
+        <h3>RAP-V</h3>
+        <p class="member">Fuda Ye</p>
+        <p class="focus">Visual token routing &amp; pruning</p>
+        <p class="status-line"><span class="status completed">Completed</span> <span class="venue">Submitted to AAAI 2027</span></p>
+      </li>
+      <li class="project">
+        <h3>Agent RSI</h3>
+        <p class="member">Fuda Ye</p>
+        <p class="status-line"><span class="status ongoing">Ongoing</span></p>
+      </li>
+    </ul>
+  </section>
+
+  <section class="research-area" id="data-representation" aria-labelledby="data-representation-heading">
+    <h2 id="data-representation-heading">Data Representation</h2>
+    <ul class="projects">
+      <li class="project">
+        <h3>Saturn</h3>
+        <p class="member">Zuohan Wu</p>
+        <p class="focus">Ontology-guided table discovery</p>
+        <p class="status-line"><span class="status published">Published / Public</span> <span class="venue">PVLDB 2026 / VLDB 2027</span></p>
+      </li>
+      <li class="project">
+        <h3>Ontology Construction &amp; Evaluation</h3>
+        <p class="member">Zuohan Wu</p>
+        <p class="status-line"><span class="status ongoing">Ongoing</span></p>
+      </li>
+      <li class="project">
+        <h3>HyperDoc</h3>
+        <p class="member">Wenxin Zhao</p>
+        <p class="focus">Multimodal document hypergraphs</p>
+        <p class="status-line"><span class="status published">Published / Public</span> <span class="venue">arXiv 2026 · Accepted at ICDE 2027</span></p>
+      </li>
+      <li class="project">
+        <h3>ESP</h3>
+        <p class="member">Fuda Ye</p>
+        <p class="focus">Predictive event states</p>
+        <p class="status-line"><span class="status completed">Completed</span> <span class="venue">Submitted to ICLR 2027</span></p>
+      </li>
+    </ul>
+  </section>
+
+  <section class="research-area" id="retrieval-evidence-selection" aria-labelledby="retrieval-evidence-selection-heading">
+    <h2 id="retrieval-evidence-selection-heading">Retrieval &amp; Evidence Selection</h2>
+    <ul class="projects">
+      <li class="project">
+        <h3>IFCL</h3>
+        <p class="member">Qingfa Xiao</p>
+        <p class="focus">Fine-grained sentence representations</p>
+        <p class="status-line"><span class="status published">Published / Public</span> <span class="venue">ECAI 2023</span></p>
+      </li>
+      <li class="project">
+        <h3>Topic-DPR</h3>
+        <p class="member">Qingfa Xiao</p>
+        <p class="focus">Topic-aware dense retrieval</p>
+        <p class="status-line"><span class="status published">Published / Public</span> <span class="venue">Findings of EMNLP 2023</span></p>
+      </li>
+      <li class="project">
+        <h3>OFGA</h3>
+        <p class="member">Zuohan Wu</p>
+        <p class="focus">Online evidence graphs</p>
+        <p class="status-line"><span class="status ongoing">Ongoing</span> <span class="venue">Target venue ACL 2027</span></p>
+      </li>
+    </ul>
+  </section>
+
+  <section class="research-area" id="data-evaluation" aria-labelledby="data-evaluation-heading">
+    <h2 id="data-evaluation-heading">Data &amp; Evaluation</h2>
+    <ul class="projects">
+      <li class="project">
+        <h3>Data Synthesis</h3>
+        <p class="member">Le Cheng</p>
+        <p class="status-line"><span class="status pending">To confirm</span></p>
+      </li>
+      <li class="project">
+        <h3>XPose</h3>
+        <p class="member">Luyu Qiu</p>
+        <p class="focus">Pose explanation &amp; data augmentation</p>
+        <p class="status-line"><span class="status published">Published / Public</span> <span class="venue">arXiv 2024</span></p>
+      </li>
+      <li class="project">
+        <h3>SnapBench</h3>
+        <p class="member">Fuda Ye</p>
+        <p class="focus">Multimodal retrieval robustness</p>
+        <p class="status-line"><span class="status published">Published / Public</span> <span class="venue">Findings of EMNLP 2026 · Co-first author Zirong Chen</span></p>
+      </li>
+    </ul>
+  </section>
+
+  <section class="research-area" id="interpretability-model-foundations" aria-labelledby="interpretability-model-foundations-heading">
+    <h2 id="interpretability-model-foundations-heading">Interpretability &amp; Model Foundations</h2>
+    <ul class="projects">
+      <li class="project">
+        <h3>Robust Perturbation Explanations</h3>
+        <p class="member">Luyu Qiu</p>
+        <p class="focus">OOD-aware attribution</p>
+        <p class="status-line"><span class="status published">Published / Public</span> <span class="venue">The Web Conference 2022</span></p>
+      </li>
+      <li class="project">
+        <h3>GEGNN</h3>
+        <p class="member">Luyu Qiu</p>
+        <p class="focus">Graph expressivity &amp; generalization</p>
+        <p class="status-line"><span class="status published">Published / Public</span> <span class="venue">The VLDB Journal 2026</span></p>
+      </li>
+      <li class="project">
+        <h3>Transformer Multiplication</h3>
+        <p class="member">Luyu Qiu</p>
+        <p class="focus">Carry &amp; intermediate-state analysis</p>
+        <p class="status-line"><span class="status published">Published / Public</span> <span class="venue">arXiv 2024</span></p>
+      </li>
+      <li class="project">
+        <h3>Human Strategies for Arithmetic</h3>
+        <p class="member">Luyu Qiu</p>
+        <p class="focus">Explain &amp; tune Transformers</p>
+        <p class="status-line"><span class="status published">Published / Public</span> <span class="venue">arXiv 2026</span></p>
+      </li>
+      <li class="project">
+        <h3>CAPO</h3>
+        <p class="member">Zuohan Wu</p>
+        <p class="focus">Reflection &amp; self-correction analysis</p>
+        <p class="status-line"><span class="status published">Published / Public</span> <span class="venue">Findings of IJCNLP-AACL 2026</span></p>
+      </li>
+    </ul>
+  </section>
+  <section class="research-area" id="research-relationships" aria-labelledby="research-relationships-heading">
+    <h2 id="research-relationships-heading">Research relationships</h2>
+    <dl class="relations">
+      <div><dt>Systems Infrastructure</dt><dd>Agentic Data Use, Data Representation</dd></div>
+      <div><dt>Interpretability &amp; Model Foundations</dt><dd>Agentic Data Use, Retrieval &amp; Evidence Selection</dd></div>
+      <div><dt>Data Representation</dt><dd>Agentic Data Use</dd></div>
+      <div><dt>Retrieval &amp; Evidence Selection</dt><dd>Agentic Data Use</dd></div>
+      <div><dt>Data &amp; Evaluation</dt><dd>Data Representation, Retrieval &amp; Evidence Selection</dd></div>
+    </dl>
+  </section>
+</main>
+<footer><p>The group worksheet lists 30 work entries across six research areas. Interactive Text-to-SQL combines two manuscripts.</p></footer>
+</div>
+</body>
+</html>
